@@ -1,0 +1,17 @@
+configuration {
+    font: "JetBrainsMono Nerd Font Bold 12 ";
+    show-icons: true;
+}
+
+/* The theme MUST be imported here, before your custom tweaks */
+@theme "Arc-Dark"
+
+window {
+    width: 60%; /* Making it wider */
+}
+
+listview {
+    columns: 2;
+    lines: 8;
+    fixed-columns: true;
+}
